@@ -234,7 +234,7 @@ This project teaches:
 
 ### Simplifications vs. Real Git
 1. **Commits only track added/modified files, not full tree** (acceptable for scope)
-2. **Simple hash instead of SHA-256** (deterministic Python-style hash)
+2. **Simple deterministic custom hash instead of cryptographic hashing
 3. **No branch support** (always "main")
 4. **No merging** (linear history only)
 5. **No compression** (files stored as-is)
@@ -275,7 +275,7 @@ After the core 7 features work, you could add:
 - ✅ Windows path compatibility
 - ✅ No global variables
 - ✅ Comprehensive comments where needed
-- ✅ Proper file sys stem error handling
+- ✅ Proper file system error handling
 
 ---
 
@@ -295,20 +295,20 @@ After the core 7 features work, you could add:
 
 ## 📄 License
 
-Educational purpose - feel free to use and modify for learning.
+Educational purposes — feel free to use and modify for learning.
 
 ---
 
 ## 👨‍💻 Author Notes
 
 This project successfully demonstrates:
-- Professional-grade C++ systems programming
+- Intermediate-to-advanced C++ systems programming
 - Clear architecture and design patterns  
 - Complete end-to-end feature implementation
 - Testing and debugging practices
 - Cross-platform code writing
 - Clean, maintainable code
 
-**Status: PRODUCTION READY for educational purposes** ✅
+**Status: Feature-complete and stable for educational use** ✅
 
 All 7 core features fully implemented and tested.
